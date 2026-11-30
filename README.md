@@ -1,88 +1,37 @@
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=3500&pause=2000&color=1255FF&center=true&vCenter=true&random=false&width=500&lines=Hi!+I+am+Dhruv+Meshram." alt="Typing SVG" />
-</a>
-
 <p align="center">
-  🎓 B.Tech CSE @ <strong>IIT Gandhinagar</strong> &nbsp;|&nbsp; 🤖 AI &amp; ML Enthusiast &nbsp;|&nbsp; 📍 Nagpur, Maharashtra, India
+  <img src="assets/header.svg" width="100%" alt="Dhruv Meshram — B.Tech Computer Science &amp; Engineering, IIT Gandhinagar. Interests: machine learning, systems, motorsport." />
 </p>
 
----
-
-## 🧩 Languages, Libraries &amp; Frameworks
-
-<h4 align="center">Languages</h4>
 <p align="center">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/sql-%23003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Verilog-%23000D2B.svg?style=for-the-badge&logo=Verilog&logoColor=white" alt="Verilog" />
+  <img src="assets/s1.svg" width="100%" alt="Sector 1: Skills" />
+  <img src="assets/skills.svg" width="100%" alt="Languages: Python, C++, C, JavaScript, SQL, Verilog. ML/AI: PyTorch, TensorFlow, scikit-learn, XGBoost. Data: NumPy, pandas, Matplotlib, Seaborn, Plotly. Web: HTML5, CSS3, React, Next.js, Flask, Node.js. Databases: MySQL, PostgreSQL, MongoDB. Tools: Git, GitHub, Docker, Linux, Jupyter, Colab, VS Code." />
 </p>
 
-<h4 align="center">Web</h4>
 <p align="center">
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="assets/s2.svg" width="100%" alt="Sector 2: Projects" />
+  <a href="https://github.com/dhruv-meshram/wallz-adversarial-rl"><img src="assets/p1.svg" width="100%" alt="P1 Wallz Adversarial RL: self-play Double-DQN beats Alpha-Beta Minimax 74%" /></a>
+  <a href="https://github.com/dhruv-meshram/nids-zero-day-generalization"><img src="assets/p2.svg" width="100%" alt="P2 NIDS Zero-Day Generalization: ML benchmark on 17 unseen NSL-KDD attack types" /></a>
+  <a href="https://github.com/dhruv-meshram/mcp-network-assistant"><img src="assets/p3.svg" width="100%" alt="P3 MCP Network Assistant: LLM-driven router management enforced on a Raspberry Pi" /></a>
 </p>
 
-<h4 align="center">ML / AI</h4>
 <p align="center">
-  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge&logo=python&logoColor=white" alt="XGBoost" />
-</p>
-
-<h4 align="center">Data Science</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
-</p>
-
-<h4 align="center">Databases</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/mongodb-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
-
-<h4 align="center">Tools &amp; Platforms</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=google-colab&logoColor=white" alt="Google Colab" />
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p>
+  <img src="assets/s3.svg" width="100%" alt="Sector 3: GitHub stats" />
   <a href="https://github.com/dhruv-meshram">
-    <img src="https://github-readme-stats.vercel.app/api?username=dhruv-meshram&theme=dark&hide_border=false&show_icons=true" alt="Dhruv's GitHub Stats" />
+    <img src="https://github-readme-stats.vercel.app/api?username=dhruv-meshram&show_icons=true&bg_color=0B0D10&title_color=E10600&icon_color=00D2BE&text_color=E8EAED&border_color=2A2F36&border_radius=6" alt="Dhruv's GitHub Stats" />
   </a>
 </p>
 
----
+<p align="center">
+  <a href="mailto:dhruvvmeshram@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/dhruvv-meshram/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="https://dhruv-meshram.github.io/"><img src="assets/btn-website.svg" height="44" alt="Website" /></a>
+  <a href="https://www.instagram.com/dhruvv_ww?igsh=MWNsa3FiZ3cxYnIzMA=="><img src="assets/btn-instagram.svg" height="44" alt="Instagram" /></a>
+</p>
 
-### Feel free to connect!
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dhruv-meshram&style=flat-square&color=E10600&label=PROFILE+VIEWS&abbreviated=true" alt="Profile views" />
+</p>
 
-[![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:dhruvvmeshram@gmail.com)
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/dhruvv-meshram/)
-[![Instagram](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/dhruvv_ww?igsh=MWNsa3FiZ3cxYnIzMA==)
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=dhruv-meshram&style=for-the-badge&abbreviated=true" />
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="" />
 </p>
