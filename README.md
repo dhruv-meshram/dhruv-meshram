@@ -1,37 +1,49 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Dhruv Meshram — B.Tech Computer Science &amp; Engineering, IIT Gandhinagar. Level 1 ML / AI, level 2 systems, level 3 motorsport." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+    <img src="assets/header-light.svg" width="100%" alt="Dhruv Meshram — B.Tech Computer Science &amp; Engineering, IIT Gandhinagar" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="assets/s1.svg" width="100%" alt="World 1-1: Inventory (skills)" />
-  <img src="assets/skills.svg" width="100%" alt="Languages: Python, C++, C, JavaScript, SQL, Verilog. ML/AI: PyTorch, TensorFlow, scikit-learn, XGBoost. Data: NumPy, pandas, Matplotlib, Seaborn, Plotly. Web: HTML5, CSS3, React, Next.js, Flask, Node.js. Databases: MySQL, PostgreSQL, MongoDB. Tools: Git, GitHub, Docker, Linux, Jupyter, Colab, VS Code." />
-</p>
-
-<p align="center">
-  <img src="assets/s2.svg" width="100%" alt="World 1-2: Quest log (projects)" />
-  <a href="https://github.com/dhruv-meshram/wallz-adversarial-rl"><img src="assets/p1.svg" width="100%" alt="Quest 01 Wallz Adversarial RL: self-play Double-DQN beats Alpha-Beta Minimax 74%" /></a>
-  <a href="https://github.com/dhruv-meshram/nids-zero-day-generalization"><img src="assets/p2.svg" width="100%" alt="Quest 02 NIDS Zero-Day Generalization: ML benchmark on 17 unseen NSL-KDD attack types" /></a>
-  <a href="https://github.com/dhruv-meshram/mcp-network-assistant"><img src="assets/p3.svg" width="100%" alt="Quest 03 MCP Network Assistant: LLM-driven router management enforced on a Raspberry Pi" /></a>
-</p>
-
-<p align="center">
-  <img src="assets/s3.svg" width="100%" alt="World 1-3: Player stats (GitHub)" />
-  <a href="https://github.com/dhruv-meshram">
-    <img src="https://github-readme-stats.vercel.app/api?username=dhruv-meshram&show_icons=true&bg_color=0E0E24&title_color=FFD93D&icon_color=3DDCFF&text_color=F4F4F4&border_color=FF4DA6&border_radius=0" alt="Dhruv's GitHub Stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sec-work-dark.svg" />
+    <img src="assets/sec-work-light.svg" width="100%" alt="Selected Work" />
+  </picture>
+  <a href="https://github.com/dhruv-meshram/wallz-adversarial-rl">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/p1-dark.svg" />
+      <img src="assets/p1-light.svg" width="100%" alt="Wallz Adversarial RL — Double-DQN self-play beats Alpha-Beta Minimax 74%; 96.6% exact-solver agreement" />
+    </picture>
+  </a>
+  <a href="https://github.com/dhruv-meshram/nids-zero-day-generalization">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/p2-dark.svg" />
+      <img src="assets/p2-light.svg" width="100%" alt="NIDS Zero-Day Generalization — Leakage-free ML benchmark across 17 unseen NSL-KDD attack types" />
+    </picture>
+  </a>
+  <a href="https://github.com/dhruv-meshram/mcp-network-assistant">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/p3-dark.svg" />
+      <img src="assets/p3-light.svg" width="100%" alt="MCP Network Assistant — Policy-authorized LLM router control enforced on Raspberry Pi via nftables" />
+    </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="mailto:dhruvvmeshram@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/dhruvv-meshram/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
-  <a href="https://dhruv-meshram.github.io/"><img src="assets/btn-website.svg" height="44" alt="Website" /></a>
-  <a href="https://www.instagram.com/dhruvv_ww?igsh=MWNsa3FiZ3cxYnIzMA=="><img src="assets/btn-instagram.svg" height="44" alt="Instagram" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sec-stack-dark.svg" />
+    <img src="assets/sec-stack-light.svg" width="100%" alt="Stack" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+    <img src="assets/stack-light.svg" width="100%" alt="Languages: Python, C++, C, JavaScript, SQL, Verilog. ML and Data: PyTorch, TensorFlow, scikit-learn, XGBoost, NumPy, pandas, Matplotlib, Plotly. Web and DB: React, Next.js, Flask, Node.js, HTML5, CSS3, PostgreSQL, MySQL, MongoDB. Tools: Git, GitHub, Docker, Linux, Jupyter, VS Code." />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dhruv-meshram&style=flat-square&color=FF4DA6&label=PLAYERS+JOINED&abbreviated=true" alt="Profile views" />
-</p>
-
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="" />
+  <a href="mailto:dhruvvmeshram@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img src="assets/btn-email-light.svg" height="36" alt="Email" /></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/dhruvv-meshram/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg" /><img src="assets/btn-linkedin-light.svg" height="36" alt="LinkedIn" /></picture></a>&nbsp;
+  <a href="https://dhruv-meshram.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-website-dark.svg" /><img src="assets/btn-website-light.svg" height="36" alt="Website" /></picture></a>&nbsp;
+  <a href="https://www.instagram.com/dhruvv_ww?igsh=MWNsa3FiZ3cxYnIzMA=="><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-instagram-dark.svg" /><img src="assets/btn-instagram-light.svg" height="36" alt="Instagram" /></picture></a>
 </p>
